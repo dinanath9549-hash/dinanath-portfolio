@@ -66,3 +66,132 @@ nav a:hover {
     color: #a78bfa;
 }
 
+/* ===== MODERN HERO SECTION ===== */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: white;
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    background:
+        radial-gradient(circle at top left,
+        #263c80, transparent 45%),
+        radial-gradient(circle at bottom right,
+        #501b75, transparent 45%),
+        #0b1020;
+}
+
+/* Glass Card */
+
+.hero-content {
+    max-width: 850px;
+    padding: 55px 40px;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 25px;
+
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Small Tag */
+
+.hero-tag {
+    color: #38bdf8;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+/* Main Heading */
+
+.hero h1 {
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+/* Subtitle */
+
+.hero h2 {
+    color: #b69cff;
+    font-size: 25px;
+}
+
+/* Description */
+
+.hero p {
+    color: #cbd5e1;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Buttons */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.hero-buttons a {
+    padding: 14px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #38bdf8;
+    color: #0b1020;
+}
+
+.btn-secondary {
+    border: 1px solid #38bdf8;
+    color: white;
+}
+
+.hero-buttons a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px #38bdf855;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .hero-content {
+        padding: 35px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+}
+
